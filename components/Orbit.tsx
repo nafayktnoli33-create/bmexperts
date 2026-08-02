@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 
 type OrbitNode = {
   label: string;
@@ -74,14 +75,16 @@ export default function Orbit() {
           ))}
         </svg>
 
-        <div className="absolute left-1/2 top-1/2 flex h-[28%] min-h-[140px] w-[28%] min-w-[140px] -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-brand/20 bg-brand px-4 text-center text-white shadow-soft">
-          <span className="text-[1.15rem] font-semibold leading-none sm:text-[1.35rem]">
-            BM EXPERTS
-          </span>
-          <span className="mt-2 text-[0.72rem] font-medium uppercase tracking-[0.25em] text-white/85">
-            Growth System
-          </span>
-        </div>
+<div className="absolute left-1/2 top-1/2 flex h-[28%] min-h-[140px] w-[28%] min-w-[140px] -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-xl">
+  <Image
+    src="/logo.svg"
+    alt="BM Experts Logo"
+    width={150}
+    height={150}
+    className="object-contain w-[75%] h-[75%]"
+    priority
+  />
+</div>
 
         {orbitNodes.map((node) => {
           const isActive = activeNode === node.label;
