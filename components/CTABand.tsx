@@ -26,11 +26,11 @@ export default function CTABand({
             Contact Us
           </Link>
           <a
-            href={`tel:${company.phone}`}
-            className="btn border border-white/50 text-white hover:bg-white/10"
-          >
-            {company.phoneDisplay}
-          </a>
+  href={`mailto:${company.email}`}
+  className="block text-center text-xl font-bold text-white hover:underline"
+>
+  {company.email}
+</a>
           <p className="text-center text-sm text-white/70">{company.replySla}</p>
         </div>
       </div>

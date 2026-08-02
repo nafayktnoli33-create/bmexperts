@@ -53,14 +53,7 @@ export default function ContactPage() {
                 >
                   {company.email}
                 </a>
-                <p className="mt-1 text-sm text-white/75">{company.replySla}.</p>
-                <p className="mt-5 text-sm text-white/75">Phone</p>
-                <a
-                  href={`tel:${company.phone}`}
-                  className="mt-1 block text-xl font-bold hover:underline"
-                >
-                  {company.phoneDisplay}
-                </a>
+                
                 <p className="mt-1 text-sm text-white/75">{company.hours}</p>
               </div>
 

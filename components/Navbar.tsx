@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
@@ -8,8 +9,6 @@ const desktopLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About Us" },
   { href: "/services", label: "Services" },
-  { href: null, label: "Process" },
-  { href: null, label: "Case Studies" },
   { href: "/blogs", label: "Insights" },
   { href: "/contact", label: "Contact" },
 ];
@@ -129,13 +128,12 @@ export default function Navbar() {
 
 function BMLogo() {
   return (
-    <span className="flex flex-col items-start leading-none">
-      <span className="text-2xl font-extrabold tracking-tight text-brand">
-        BM<span className="text-ink">.</span>
-      </span>
-      <span className="text-[9px] font-semibold uppercase tracking-[0.35em] text-ink-muted">
-        Experts
-      </span>
-    </span>
+    <Image
+      src="/logo.svg"
+      alt="BM Experts"
+      width={180}
+      height={60}
+      priority
+    />
   );
 }

@@ -158,9 +158,7 @@ export const plans = [
 
 export const company = {
   name: "BM Experts",
-  email: "hello@BMExperts.com",
-  phone: "+92-30000000",
-  phoneDisplay: "+92-30000000",
+ email: "info@bmexperts.org",
   hours: "Mon-Fri: 9am to 7pm",
   replySla: "Replies within 1 business hour",
 };
