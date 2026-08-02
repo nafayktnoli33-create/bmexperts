@@ -27,10 +27,6 @@ export default function Footer() {
           <a href={`mailto:${company.email}`} className="block font-medium text-ink hover:text-brand">
             {company.email}
           </a>
-          <a href={`tel:${company.phone}`} className="mt-1 block hover:text-brand">
-            {company.phoneDisplay}
-          </a>
-          <p className="mt-1">{company.hours}</p>
         </div>
       </div>
       <div className="border-t border-brand-wash3">
