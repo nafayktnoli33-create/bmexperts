@@ -81,7 +81,7 @@ export default function Navbar() {
 
           <div className="flex items-center gap-2">
             <Link href="/contact" className="btn-primary hidden md:inline-flex">
-              Book a call
+              Book a Meeting
             </Link>
             <button
               className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-brand/20 text-brand transition-colors hover:bg-brand-wash focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40 md:hidden"

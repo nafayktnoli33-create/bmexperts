@@ -275,7 +275,7 @@ export default function AboutPage() {
 
             <div className="mt-8 flex flex-wrap gap-3">
               <Link href="/contact" className="btn bg-white text-brand hover:bg-brand-wash">
-                Book a Call
+                Book a Meeting
               </Link>
               <Link href="/contact" className="btn border border-white/40 text-white hover:bg-white/10">
                 Contact Us
