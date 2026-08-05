@@ -43,8 +43,8 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-brand/10 bg-white/90 backdrop-blur">
-      <div className="container-site py-4">
-        <div className="relative flex items-center justify-between rounded-full border border-brand/10 bg-white/90 px-4 py-3 shadow-nav sm:px-6">
+      <div className="container-site py-2">
+       <div className="relative flex items-center justify-between rounded-full border border-brand/10 bg-white/90 px-3 py-2">
           <Link href="/" className="flex items-center gap-2" aria-label="BM Experts home">
             <BMLogo />
           </Link>
@@ -131,8 +131,8 @@ function BMLogo() {
     <Image
       src="/logo.svg"
       alt="BM Experts"
-      width={180}
-      height={60}
+      width={140}
+      height={45}
       priority
     />
   );
